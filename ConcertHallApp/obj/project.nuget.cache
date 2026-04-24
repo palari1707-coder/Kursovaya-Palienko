@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Er7hR3Hx0HA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\arian\\OneDrive\\Рабочий стол\\src\\ConcertHallApp\\ConcertHallApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\arian\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\7.0.1\\microsoft.extensions.logging.abstractions.7.0.1.nupkg.sha512",
+    "C:\\Users\\arian\\.nuget\\packages\\mysqlconnector\\2.3.7\\mysqlconnector.2.3.7.nupkg.sha512"
+  ],
+  "logs": []
+}

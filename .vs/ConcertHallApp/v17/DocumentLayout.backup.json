@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\bookingeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\bookingeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\bookingeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\bookingeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|c:\\users\\arian\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\concerthallapp\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7DAB6D0-9C39-4B1B-8C24-0C9A11D4C6C1}|ConcertHallApp\\ConcertHallApp.csproj|solutionrelative:concerthallapp\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\PasswordHasher.cs",
+              "RelativeToolTip": "ConcertHallApp\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:54:04.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\LoginForm.cs",
+              "RelativeToolTip": "ConcertHallApp\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T06:23:40.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\BookingEditForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\BookingEditForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\BookingEditForm.cs",
+              "RelativeToolTip": "ConcertHallApp\\BookingEditForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T06:28:58.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\ClientForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\ClientForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\ClientForm.cs",
+              "RelativeToolTip": "ConcertHallApp\\ClientForm.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T06:29:10.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\Models.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\Models.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\Models.cs",
+              "RelativeToolTip": "ConcertHallApp\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:26:35.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\RegisterForm.cs",
+              "RelativeToolTip": "ConcertHallApp\\RegisterForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:25:25.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Services.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\Services.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\Services.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\Services.cs",
+              "RelativeToolTip": "ConcertHallApp\\Services.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwFQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T06:27:12.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\BookingEditForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\BookingEditForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\BookingEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ConcertHallApp\\BookingEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T10:49:48.937Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManagerForm.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\ManagerForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\ManagerForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\ManagerForm.cs",
+              "RelativeToolTip": "ConcertHallApp\\ManagerForm.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwOEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T06:29:11.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\Program.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\Program.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\Program.cs",
+              "RelativeToolTip": "ConcertHallApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:20:50.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Db.cs",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\Db.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\Db.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\Db.cs",
+              "RelativeToolTip": "ConcertHallApp\\Db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T06:23:45.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ConcertHallApp\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:24:43.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\ClientForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\ClientForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\ClientForm.cs [Design]",
+              "RelativeToolTip": "ConcertHallApp\\ClientForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:21:38.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManagerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\ManagerForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\ManagerForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\ManagerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ConcertHallApp\\ManagerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:38:48.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "ConcertHallApp\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\arian\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\src\\ConcertHallApp\\RegisterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ConcertHallApp\\RegisterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T08:25:23.283Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
